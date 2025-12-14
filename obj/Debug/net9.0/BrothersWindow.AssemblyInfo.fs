@@ -10,7 +10,7 @@ open System.Reflection
 [<assembly: System.Reflection.AssemblyCompanyAttribute("BrothersWindow")>]
 [<assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")>]
 [<assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")>]
-[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+918a56c62b42ed3b346188367a3fbd7d0d6c2fae")>]
+[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19882aff95af00e199bc1950293183b5c030d6ce")>]
 [<assembly: System.Reflection.AssemblyProductAttribute("BrothersWindow")>]
 [<assembly: System.Reflection.AssemblyTitleAttribute("BrothersWindow")>]
 [<assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")>]
